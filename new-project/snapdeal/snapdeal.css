@@ -1,0 +1,98 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(255, 203, 228);
+}
+
+.parent-of-snapdeal1{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: rgb(216, 112, 147) -9px -16px 8px 18px ;
+   
+}
+   
+
+.logo1 img {
+    display: flex;
+    background: white;
+}
+
+.navlink1 {
+    display: flex;
+    gap: 30px;
+    padding: 15px;
+}
+
+.navlink1 a {
+    text-decoration: none;
+    color: black;
+   
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: small;
+    padding: 3px;
+    text-transform: uppercase;
+    font-weight: 500;
+    
+}
+
+.navlink2 {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    padding: 20px;
+    
+}
+
+.navlink2 a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: cursive;
+    font-size: small;
+    padding: 10px;
+    color: rgb(64, 22, 22);
+    text-shadow:rgb(255, 0, 140) 1px 1px 15px;
+}
+
+/* .interimg img{
+    width: 100%;
+} */
+
+.parent-box1 {
+    background-color: rgb(255, 203, 228);
+    /* box-shadow: white 1px 1px 40px 1px; */
+    padding: 50px;
+   
+}
+
+.items1{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    gap: 40px;
+    
+    
+}
+
+.items1 a{
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    font-size: small;
+}
+
+.items1 img {
+    border-radius: 30px;
+    box-shadow: 1px 5px 10px 1px rgb(222, 138, 224);
+}
+
+.items1 p{
+    text-align: center;
+    padding: 10px;
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 100;
+}

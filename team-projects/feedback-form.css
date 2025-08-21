@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    padding: 0;
+
+
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid black; */
+    height: 750px;
+    width: 500px;
+    margin: 100px;
+    padding: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    box-shadow: 0.5px 0.2px 5px 0.3px black;
+    border-radius: 10px;
+
+
+}
+
+.form-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.feedback-form textarea {
+    width: 450px;
+    height: 80px;
+    outline: none;
+
+}
+
+.submit-buttom input {
+    padding: 15px;
+    width: 490px;
+    color: white;
+    background-color: black;
+    margin-bottom: 40px;
+
+
+}
+
+
+
+.name {
+    display: flex;
+    gap: 20px;
+}
+
+.email {
+    display: flex;
+    gap: 20px;
+
+}
+
+.feedback-form input {
+    padding: 5px;
+    width: 250px;
+}
+
+.name input {
+    margin-left: 62px;
+    padding: 5px;
+    width: 250px;
+}
+
+.email input {
+    margin-left: 62px;
+    padding: 5px;
+    width: 250px;
+}
